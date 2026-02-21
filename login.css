@@ -1,0 +1,430 @@
+/* ===== Login Page — Premium Redesign ===== */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: var(--space-4);
+}
+
+/* Animated Mesh Gradient Background */
+.login-bg {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(0, 212, 255, 0.12), transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.1), transparent 50%),
+        radial-gradient(ellipse at 60% 80%, rgba(255, 45, 120, 0.08), transparent 50%),
+        radial-gradient(ellipse at 10% 90%, rgba(0, 255, 136, 0.06), transparent 50%),
+        var(--color-bg-primary);
+    z-index: 0;
+    animation: gradientShift 8s ease infinite;
+    background-size: 200% 200%;
+}
+
+/* Enhanced Floating Particles */
+.particles {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(100vh) rotate(0deg) scale(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.6;
+        transform: translateY(80vh) rotate(72deg) scale(1);
+    }
+
+    90% {
+        opacity: 0.4;
+    }
+
+    100% {
+        transform: translateY(-100px) rotate(720deg) scale(0.5);
+        opacity: 0;
+    }
+}
+
+.particle:nth-child(1) {
+    left: 5%;
+    width: 4px;
+    height: 4px;
+    animation-duration: 14s;
+    animation-delay: 0s;
+    background: var(--color-accent-cyan);
+    box-shadow: 0 0 8px var(--color-accent-cyan)
+}
+
+.particle:nth-child(2) {
+    left: 15%;
+    width: 6px;
+    height: 6px;
+    animation-duration: 18s;
+    animation-delay: 1s;
+    background: var(--color-accent-violet);
+    box-shadow: 0 0 12px var(--color-accent-violet)
+}
+
+.particle:nth-child(3) {
+    left: 25%;
+    width: 3px;
+    height: 3px;
+    animation-duration: 12s;
+    animation-delay: 3s;
+    background: var(--color-accent-lime);
+    box-shadow: 0 0 8px var(--color-accent-lime)
+}
+
+.particle:nth-child(4) {
+    left: 38%;
+    width: 5px;
+    height: 5px;
+    animation-duration: 20s;
+    animation-delay: 0.5s;
+    background: var(--color-accent-cyan);
+    box-shadow: 0 0 10px var(--color-accent-cyan)
+}
+
+.particle:nth-child(5) {
+    left: 50%;
+    width: 7px;
+    height: 7px;
+    animation-duration: 15s;
+    animation-delay: 2s;
+    background: var(--color-accent-magenta);
+    box-shadow: 0 0 14px var(--color-accent-magenta)
+}
+
+.particle:nth-child(6) {
+    left: 62%;
+    width: 3px;
+    height: 3px;
+    animation-duration: 17s;
+    animation-delay: 4s;
+    background: var(--color-accent-violet);
+    box-shadow: 0 0 8px var(--color-accent-violet)
+}
+
+.particle:nth-child(7) {
+    left: 75%;
+    width: 5px;
+    height: 5px;
+    animation-duration: 13s;
+    animation-delay: 6s;
+    background: var(--color-accent-lime);
+    box-shadow: 0 0 10px var(--color-accent-lime)
+}
+
+.particle:nth-child(8) {
+    left: 88%;
+    width: 4px;
+    height: 4px;
+    animation-duration: 16s;
+    animation-delay: 1s;
+    background: var(--color-accent-cyan);
+    box-shadow: 0 0 8px var(--color-accent-cyan)
+}
+
+.particle:nth-child(9) {
+    left: 30%;
+    width: 5px;
+    height: 5px;
+    animation-duration: 19s;
+    animation-delay: 5s;
+    background: var(--color-accent-orange);
+    box-shadow: 0 0 10px var(--color-accent-orange)
+}
+
+.particle:nth-child(10) {
+    left: 70%;
+    width: 3px;
+    height: 3px;
+    animation-duration: 11s;
+    animation-delay: 7s;
+    background: var(--color-accent-gold);
+    box-shadow: 0 0 8px var(--color-accent-gold)
+}
+
+.particle:nth-child(11) {
+    left: 45%;
+    width: 6px;
+    height: 6px;
+    animation-duration: 22s;
+    animation-delay: 2s;
+    background: var(--color-accent-magenta);
+    box-shadow: 0 0 12px var(--color-accent-magenta)
+}
+
+.particle:nth-child(12) {
+    left: 92%;
+    width: 4px;
+    height: 4px;
+    animation-duration: 14s;
+    animation-delay: 8s;
+    background: var(--color-accent-violet);
+    box-shadow: 0 0 8px var(--color-accent-violet)
+}
+
+/* Orbiting Element */
+.orbit-ring {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.orbit-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: orbit linear infinite;
+}
+
+.orbit-dot:nth-child(1) {
+    background: var(--color-accent-cyan);
+    box-shadow: 0 0 10px var(--color-accent-cyan);
+    animation-duration: 8s;
+}
+
+.orbit-dot:nth-child(2) {
+    background: var(--color-accent-violet);
+    box-shadow: 0 0 10px var(--color-accent-violet);
+    animation-duration: 12s;
+    animation-delay: -4s;
+}
+
+.orbit-dot:nth-child(3) {
+    background: var(--color-accent-magenta);
+    box-shadow: 0 0 10px var(--color-accent-magenta);
+    animation-duration: 16s;
+    animation-delay: -8s;
+}
+
+/* Login Card — Premium Glass */
+.login-card {
+    position: relative;
+    z-index: 10;
+    background: rgba(12, 18, 41, 0.75);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-xl);
+    padding: var(--space-10);
+    width: 100%;
+    max-width: 440px;
+    box-shadow: var(--shadow-xl), 0 0 80px rgba(0, 212, 255, 0.06);
+    animation: slideUp 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.login-card::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), transparent 40%, transparent 60%, rgba(168, 85, 247, 0.1));
+    z-index: -1;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.login-card:hover::after {
+    opacity: 1;
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.login-logo-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto var(--space-4);
+    background: var(--gradient-primary);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    box-shadow: var(--shadow-glow-cyan);
+    animation: float 4s ease-in-out infinite, glow 3s ease-in-out infinite;
+    position: relative;
+}
+
+.login-logo h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-black);
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.02em;
+}
+
+.login-logo p {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+    margin-top: var(--space-1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.login-form .form-input {
+    padding: 0.9rem 1.1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all var(--transition-base);
+}
+
+.login-form .form-input:focus {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--color-accent-cyan);
+    box-shadow: var(--color-border-glow);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 0.95rem;
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-bold);
+    border-radius: var(--radius-md);
+    background: var(--gradient-primary);
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: 0 4px 25px var(--color-accent-cyan-glow);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 8px 40px var(--color-accent-cyan-glow);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+/* Role Selector — Card Style */
+.role-selector {
+    display: flex;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+}
+
+.role-option {
+    flex: 1;
+    padding: var(--space-4) var(--space-2);
+    text-align: center;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    border: 1px solid var(--color-border);
+    background: rgba(255, 255, 255, 0.02);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    transition: all var(--transition-base);
+}
+
+.role-option:hover {
+    border-color: rgba(0, 212, 255, 0.3);
+    color: var(--color-text-primary);
+    transform: translateY(-2px);
+}
+
+.role-option.active {
+    background: rgba(0, 212, 255, 0.08);
+    border-color: var(--color-accent-cyan);
+    color: var(--color-accent-cyan);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.role-option-icon {
+    display: block;
+    font-size: 1.5rem;
+    margin-bottom: var(--space-2);
+}
+
+.login-error {
+    background: rgba(255, 45, 120, 0.08);
+    border: 1px solid rgba(255, 45, 120, 0.2);
+    color: var(--color-accent-magenta);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--space-4);
+    display: none;
+}
+
+.login-error.show {
+    display: block;
+    animation: bounceIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.demo-credentials {
+    margin-top: var(--space-6);
+    padding: var(--space-4);
+    background: rgba(0, 212, 255, 0.04);
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(0, 212, 255, 0.08);
+}
+
+.demo-credentials h4 {
+    font-size: var(--font-size-xs);
+    color: var(--color-accent-cyan);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: var(--space-2);
+}
+
+.demo-credentials p {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    line-height: 2;
+}
+
+.demo-credentials code {
+    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.06);
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+}

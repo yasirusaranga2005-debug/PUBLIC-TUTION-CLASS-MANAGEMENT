@@ -1,0 +1,118 @@
+/* ===== Premium Design Tokens ===== */
+:root {
+    /* Background Colors — Rich Deep Space Theme */
+    --color-bg-primary: #060b18;
+    --color-bg-secondary: #0c1229;
+    --color-bg-tertiary: #121a3a;
+    --color-bg-card: rgba(16, 22, 52, 0.7);
+    --color-bg-card-hover: rgba(24, 32, 68, 0.85);
+    --color-bg-sidebar: #080d1f;
+    --color-bg-input: rgba(255, 255, 255, 0.04);
+    --color-bg-overlay: rgba(0, 0, 0, 0.7);
+
+    /* Accent Colors — Vibrant Neon Palette */
+    --color-accent-cyan: #00d4ff;
+    --color-accent-cyan-hover: #33ddff;
+    --color-accent-cyan-glow: rgba(0, 212, 255, 0.25);
+    --color-accent-magenta: #ff2d78;
+    --color-accent-magenta-glow: rgba(255, 45, 120, 0.25);
+    --color-accent-lime: #00ff88;
+    --color-accent-lime-glow: rgba(0, 255, 136, 0.25);
+    --color-accent-orange: #ff8a00;
+    --color-accent-orange-glow: rgba(255, 138, 0, 0.25);
+    --color-accent-violet: #a855f7;
+    --color-accent-violet-glow: rgba(168, 85, 247, 0.25);
+    --color-accent-gold: #fbbf24;
+    --color-accent-gold-glow: rgba(251, 191, 36, 0.25);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #00d4ff, #a855f7);
+    --gradient-secondary: linear-gradient(135deg, #ff2d78, #ff8a00);
+    --gradient-success: linear-gradient(135deg, #00ff88, #00d4ff);
+    --gradient-danger: linear-gradient(135deg, #ff2d78, #ff6b6b);
+    --gradient-warning: linear-gradient(135deg, #fbbf24, #ff8a00);
+    --gradient-card: linear-gradient(135deg, rgba(0, 212, 255, 0.05), rgba(168, 85, 247, 0.05));
+    --gradient-sidebar: linear-gradient(180deg, #080d1f 0%, #0a1128 100%);
+    --gradient-mesh: radial-gradient(at 40% 20%, rgba(0, 212, 255, 0.08) 0px, transparent 50%),
+        radial-gradient(at 80% 0%, rgba(168, 85, 247, 0.06) 0px, transparent 50%),
+        radial-gradient(at 0% 50%, rgba(255, 45, 120, 0.05) 0px, transparent 50%),
+        radial-gradient(at 80% 80%, rgba(0, 255, 136, 0.04) 0px, transparent 50%);
+
+    /* Text Colors */
+    --color-text-primary: #e8ecf4;
+    --color-text-secondary: #8892b0;
+    --color-text-muted: #4a5578;
+    --color-text-inverse: #060b18;
+
+    /* Borders */
+    --color-border: rgba(255, 255, 255, 0.06);
+    --color-border-light: rgba(255, 255, 255, 0.1);
+    --color-border-focus: var(--color-accent-cyan);
+    --color-border-glow: 0 0 0 3px rgba(0, 212, 255, 0.2);
+
+    /* Status */
+    --color-success: #00ff88;
+    --color-warning: #fbbf24;
+    --color-danger: #ff2d78;
+    --color-info: #00d4ff;
+
+    /* Typography */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-size-xs: 0.7rem;
+    --font-size-sm: 0.8125rem;
+    --font-size-base: 0.9375rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.375rem;
+    --font-size-2xl: 1.75rem;
+    --font-size-3xl: 2.25rem;
+    --font-size-4xl: 3rem;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-black: 800;
+
+    /* Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.6);
+    --shadow-glow-cyan: 0 0 30px rgba(0, 212, 255, 0.3);
+    --shadow-glow-magenta: 0 0 30px rgba(255, 45, 120, 0.3);
+    --shadow-glow-lime: 0 0 30px rgba(0, 255, 136, 0.3);
+
+    /* Transitions */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    /* Layout */
+    --sidebar-width: 270px;
+    --topbar-height: 68px;
+
+    /* Glass Effect */
+    --glass-bg: rgba(12, 18, 41, 0.6);
+    --glass-blur: blur(20px);
+    --glass-border: rgba(255, 255, 255, 0.06);
+}
